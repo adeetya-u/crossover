@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  /* FIFA World Cup 26 inspired vivid palette */
+  --fifa-blue: #0b5fff;
+  --fifa-pink: #ff2d78;
+  --fifa-teal: #00c389;
+  --fifa-gold: #ffc400;
+  --ink: #0a1633;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  background:
+    radial-gradient(1200px 600px at 85% -5%, rgba(255, 45, 120, 0.14), transparent 60%),
+    radial-gradient(1000px 600px at -10% 10%, rgba(11, 95, 255, 0.14), transparent 55%),
+    radial-gradient(900px 700px at 50% 110%, rgba(0, 195, 137, 0.12), transparent 55%),
+    #f3f6ff;
+  background-attachment: fixed;
+}
+
+/* Pitch: clean, bright turf */
+.pitch-grass {
+  background-image: repeating-linear-gradient(90deg, #1aa653 0 38px, #16974b 38px 76px);
+}
+.field-stripes {
+  background-image: repeating-linear-gradient(90deg, #1f8a44 0 28px, #25994d 28px 56px);
+}
+.court-wood {
+  background: linear-gradient(120deg, #f0a94a 0%, #f6bd66 40%, #ec9e3e 70%, #f6bd66 100%);
+}
+.pitch-cricket {
+  background: radial-gradient(circle at 50% 50%, #1faa55 0%, #169148 70%, #0f7d3d 100%);
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(10, 22, 51, 0.08);
+  box-shadow: 0 6px 24px -12px rgba(10, 22, 51, 0.25);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.6); opacity: 0.85; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+.pulse-ring {
+  animation: pulse-ring 1.4s ease-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, #eef2fb 0px, #e2e8f6 200px, #eef2fb 400px);
+  background-size: 800px 100%;
+  animation: shimmer 1.3s infinite linear;
+}
+
+.text-gradient {
+  background: linear-gradient(100deg, var(--fifa-blue), var(--fifa-pink) 55%, var(--fifa-teal));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(10, 22, 51, 0.18); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
