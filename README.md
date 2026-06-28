@@ -2,6 +2,8 @@
 
 **Watch soccer in a language you already speak.**
 
+### ▶️ Live demo: **[zz9n6bcu.insforge.site](https://zz9n6bcu.insforge.site/)**
+
 A second-screen FIFA World Cup companion for the millions of casual viewers who
 have no idea what's happening. Something happens, the room groans, you glance at
 your phone — and Crossover has already translated it into **basketball, American
